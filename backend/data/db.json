@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "username": "testuser",
+      "password": "$2a$10$LZIdCWAwFKiwyVyR6jiuZ.FgLEEwP913oCIFoaswtDArcS8XyiyYi",
+      "isPro": true,
+      "subscriptionPlan": "Pro Monthly",
+      "payment_status": "active",
+      "tokensUsed": 2299,
+      "tokenLimit": 500000,
+      "requestsToday": 0,
+      "dailyLimit": 100,
+      "lastRequestDate": "2026-06-16"
+    },
+    {
+      "username": "freeuser",
+      "password": "$2a$10$LZIdCWAwFKiwyVyR6jiuZ.FgLEEwP913oCIFoaswtDArcS8XyiyYi",
+      "isPro": false,
+      "subscriptionPlan": "Free Tier",
+      "payment_status": "active",
+      "tokensUsed": 0,
+      "tokenLimit": 0,
+      "requestsToday": 2,
+      "dailyLimit": 10,
+      "lastRequestDate": "2026-06-16"
+    },
+    {
+      "username": "expireduser",
+      "password": "$2a$10$LZIdCWAwFKiwyVyR6jiuZ.FgLEEwP913oCIFoaswtDArcS8XyiyYi",
+      "isPro": true,
+      "subscriptionPlan": "Pro Monthly",
+      "payment_status": "expired",
+      "tokensUsed": 500000,
+      "tokenLimit": 500000,
+      "requestsToday": 0,
+      "dailyLimit": 100,
+      "lastRequestDate": "2026-06-16"
+    }
+  ]
+}
